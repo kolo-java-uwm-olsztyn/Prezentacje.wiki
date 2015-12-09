@@ -1,0 +1,1 @@
+> Temat powinien poruszyć dwie podstawowe zasady programowania obiektowego, tj _high cohesion_ oraz _loose coupling_. Dobrze byłoby również pokazać jak wpływa to na wytworzony kod.
