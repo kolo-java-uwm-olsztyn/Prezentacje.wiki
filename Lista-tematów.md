@@ -5,8 +5,8 @@
 
 ## Tematy zaproponowane przez firmę Programiści:
 1. **Podstawy programowania obiektowego**
-2. JavaBeans
-3. Kolekcje
+2. **JavaBeans**
+3. **Kolekcje**
 4. _Systemy kontroli wersji_
 5. Systemy budowania
 6. Narzędzia ciągłej integracji
