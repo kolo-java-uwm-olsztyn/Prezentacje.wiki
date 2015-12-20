@@ -1,0 +1,1 @@
+> Należy poruszyć podstawowe rodzaje kolekcji dostępne w języku java: _java.util.Collection, java.util.List, java.util.Set, java.util.Map_ oraz ich zastosowanie. Wspomnieć o różnych rodzajach implementacji tych interfejsów (w tym o tych z pakietu _java.util.concurrent_. Omówić sposób iterowania po kolekcjach oraz modyfikowania tych kolekcji.
